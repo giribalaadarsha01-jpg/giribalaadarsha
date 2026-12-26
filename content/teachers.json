@@ -1,0 +1,146 @@
+{
+  "teachers": [
+    {
+      "photo": "/images/teachers/faces/prasenjit-pramanik-2.jpg",
+      "name": {
+        "bn": "প্রসেনজিৎ প্রামানিক",
+        "en": "Prasenjit Pramanik"
+      },
+      "role": {
+        "bn": "প্রধান শিক্ষক",
+        "en": "Head Teacher"
+      },
+      "qualification": {
+        "bn": "বি.এসসি, জে.বি.টি",
+        "en": "B.Sc., J.B.T."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০০৪",
+        "en": "2004"
+      },
+      "badge": {
+        "bn": "শিক্ষারত্ন ২০২০",
+        "en": "Shiksharatna 2020"
+      }
+    },
+    {
+      "photo": "/images/teachers/faces/barun-kumar-halder.jpg",
+      "name": {
+        "bn": "বরুণ কুমার হালদার",
+        "en": "Barun Kumar Haldar"
+      },
+      "role": {
+        "bn": "সহকারী শিক্ষক",
+        "en": "Assistant Teacher"
+      },
+      "qualification": {
+        "bn": "এম.কম, ডি.এল.এড",
+        "en": "M.Com., D.El.Ed."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০১১",
+        "en": "2011"
+      }
+    },
+    {
+      "photo": "/images/teachers/faces/radheshyam-gupta.jpg",
+      "name": {
+        "bn": "রাধেশ্যাম গুপ্তা",
+        "en": "Radheshyam Gupta"
+      },
+      "role": {
+        "bn": "সহকারী শিক্ষক",
+        "en": "Assistant Teacher"
+      },
+      "qualification": {
+        "bn": "বি.এ, ডি.এল.এড",
+        "en": "B.A., D.El.Ed."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০২৩",
+        "en": "2023"
+      }
+    },
+    {
+      "photo": "/images/teachers/faces/surojit-mondal.jpg",
+      "name": {
+        "bn": "সুরজিৎ মন্ডল",
+        "en": "Surojit Mondal"
+      },
+      "role": {
+        "bn": "সহকারী শিক্ষক",
+        "en": "Assistant Teacher"
+      },
+      "qualification": {
+        "bn": "এম.এ, ডি.এল.এড",
+        "en": "M.A., D.El.Ed."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০২৪",
+        "en": "2024"
+      }
+    },
+    {
+      "photo": "/images/teachers/faces/sudipa-samanta.jpg",
+      "name": {
+        "bn": "সুদীপা সামন্ত",
+        "en": "Sudipa Samanta"
+      },
+      "role": {
+        "bn": "সহকারী শিক্ষিকা",
+        "en": "Assistant Teacher"
+      },
+      "qualification": {
+        "bn": "এম.এ, ডি.এল.এড",
+        "en": "M.A., D.El.Ed."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০২৪",
+        "en": "2024"
+      }
+    },
+    {
+      "photo": "/images/teachers/faces/rajib-mondal.jpg",
+      "name": {
+        "bn": "রাজীব মণ্ডল",
+        "en": "Rajib Mondal"
+      },
+      "role": {
+        "bn": "সহকারী শিক্ষক",
+        "en": "Assistant Teacher"
+      },
+      "qualification": {
+        "bn": "বি.এ, ডি.এল.এড",
+        "en": "B.A., D.El.Ed."
+      },
+      "experience": {
+        "bn": "",
+        "en": ""
+      },
+      "joined": {
+        "bn": "২০২৪",
+        "en": "2024"
+      }
+    }
+  ]
+}

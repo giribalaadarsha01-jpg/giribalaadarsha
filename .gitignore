@@ -1,0 +1,12 @@
+node_modules/
+dist/
+content/site-data.js
+content/blog-index.json
+# বড় বা ব্যক্তিগত ফাইল — ইন্টারনেটে যাবে না
+YouTube/
+*.docx
+*.mp4
+images/teachers/*.jpeg
+images/blog/newspaper.png
+images/blog/mid-day-meal.jpeg
+.claude/

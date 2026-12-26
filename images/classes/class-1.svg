@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="বর্ণমালার ব্লক দিয়ে খেলছে প্রথম শ্রেণির শিশুরা"><title>বর্ণমালার ব্লক দিয়ে খেলছে প্রথম শ্রেণির শিশুরা</title><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEBFF"/><stop offset="1" stop-color="#F3EEFF"/></linearGradient></defs><rect width="400" height="300" fill="url(#bg)"/><g fill="#fff" opacity=".92"><ellipse cx="80" cy="48" rx="30" ry="12"/><ellipse cx="98" cy="40" rx="18" ry="12"/></g><g fill="#fff" opacity=".92"><ellipse cx="290" cy="40" rx="30" ry="12"/><ellipse cx="308" cy="32" rx="18" ry="12"/></g><rect y="236" width="400" height="64" fill="#F5D7A8"/><rect y="236" width="400" height="8" fill="#E8C28A"/><rect x="120" y="40" width="160" height="80" rx="10" fill="#2E6B4F"/><rect x="114" y="34" width="172" height="92" rx="12" fill="none" stroke="#A86B3C" stroke-width="8"/><text x="200" y="96" text-anchor="middle" font-family="Baloo Da 2, Arial, sans-serif" font-size="40" font-weight="800" fill="#fff">ক খ গ</text><g transform="translate(90 168) scale(1 1)">
+    <ellipse cx="0" cy="72" rx="22" ry="5" fill="#000" opacity=".08"/>
+    <path d="M-8 46 L-10 70" stroke="#B97E58" stroke-width="7" stroke-linecap="round"/>
+    <path d="M8 46 L10 70" stroke="#B97E58" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="-11" cy="72" rx="7" ry="4" fill="#4A2470"/><ellipse cx="11" cy="72" rx="7" ry="4" fill="#4A2470"/>
+    <rect x="-15" y="30" width="30" height="16" rx="4" fill="#4A2470"/>
+    <path d="M-14 6 L-30 -22" stroke="#B97E58" stroke-width="7" stroke-linecap="round"/><path d="M14 6 L30 -22" stroke="#B97E58" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-17" y="-2" width="34" height="36" rx="12" fill="#2D6FDB"/>
+    <rect x="-4" y="-8" width="8" height="10" fill="#B97E58"/>
+    
+    <circle cx="0" cy="-30" r="22" fill="#B97E58"/>
+    <path d="M-22 -32 C -22 -56 22 -56 22 -32 C 14 -42 -8 -46 -22 -32 Z" fill="#2B1B12"/>
+    <circle cx="-8" cy="-30" r="2.6" fill="#2B1F3A"/><circle cx="8" cy="-30" r="2.6" fill="#2B1F3A"/>
+    <circle cx="-14" cy="-22" r="4" fill="#FF8FA3" opacity=".55"/><circle cx="14" cy="-22" r="4" fill="#FF8FA3" opacity=".55"/>
+    <path d="M-8 -20 Q 0 -10 8 -20" stroke="#7A2E1E" stroke-width="2.6" fill="#fff" stroke-linecap="round"/>
+    
+  </g><g transform="translate(310 168) scale(1 1)">
+    <ellipse cx="0" cy="76" rx="22" ry="5" fill="#000" opacity=".08"/>
+    <path d="M-8 50 L-10 70" stroke="#F2C29B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M8 50 L10 70" stroke="#F2C29B" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="-11" cy="72" rx="7" ry="4" fill="#4A2470"/><ellipse cx="11" cy="72" rx="7" ry="4" fill="#4A2470"/>
+    <path d="M-18 30 L18 30 L24 50 L-24 50 Z" fill="#F39200"/>
+    <path d="M-14 6 L-30 -22" stroke="#F2C29B" stroke-width="7" stroke-linecap="round"/><path d="M14 6 L30 -22" stroke="#F2C29B" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-17" y="-2" width="34" height="36" rx="12" fill="#D6247F"/>
+    <rect x="-4" y="-8" width="8" height="10" fill="#F2C29B"/>
+    <circle cx="-22" cy="-44" r="8" fill="#1E1410"/><circle cx="22" cy="-44" r="8" fill="#1E1410"/><circle cx="-22" cy="-44" r="3" fill="#FF7BAC"/><circle cx="22" cy="-44" r="3" fill="#FF7BAC"/>
+    <circle cx="0" cy="-30" r="22" fill="#F2C29B"/>
+    <path d="M-22 -32 C -22 -56 22 -56 22 -32 C 14 -42 -8 -46 -22 -32 Z" fill="#1E1410"/>
+    <circle cx="-8" cy="-30" r="2.6" fill="#2B1F3A"/><circle cx="8" cy="-30" r="2.6" fill="#2B1F3A"/>
+    <circle cx="-14" cy="-22" r="4" fill="#FF8FA3" opacity=".55"/><circle cx="14" cy="-22" r="4" fill="#FF8FA3" opacity=".55"/>
+    <path d="M-8 -20 Q 0 -10 8 -20" stroke="#7A2E1E" stroke-width="2.6" fill="#fff" stroke-linecap="round"/>
+    
+  </g><g transform="translate(165 206)"><rect width="34" height="34" rx="6" fill="#F39200"/><rect x="4" y="4" width="26" height="26" rx="4" fill="#fff" opacity=".25"/><text x="17" y="25" text-anchor="middle" font-family="Baloo Da 2, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">A</text></g><g transform="translate(201 206)"><rect width="34" height="34" rx="6" fill="#129A3A"/><rect x="4" y="4" width="26" height="26" rx="4" fill="#fff" opacity=".25"/><text x="17" y="25" text-anchor="middle" font-family="Baloo Da 2, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">B</text></g><g transform="translate(183 172)"><rect width="34" height="34" rx="6" fill="#D6247F"/><rect x="4" y="4" width="26" height="26" rx="4" fill="#fff" opacity=".25"/><text x="17" y="25" text-anchor="middle" font-family="Baloo Da 2, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">C</text></g><path transform="translate(40 150)" d="M0 -7 L2.1 -2.1 L7 0 L2.1 2.1 L0 7 L-2.1 2.1 L-7 0 L-2.1 -2.1Z" fill="#FFD166"/><path transform="translate(360 120)" d="M0 -7 L2.1 -2.1 L7 0 L2.1 2.1 L0 7 L-2.1 2.1 L-7 0 L-2.1 -2.1Z" fill="#B9A0F0"/></svg>

@@ -1,0 +1,28 @@
+{
+  "testimonials": [
+    {
+      "name": { "bn": "প্রিয়াঙ্কা হালদার", "en": "Priyanka Haldar" },
+      "child": { "bn": "অভিভাবক", "en": "Parent" },
+      "text": {
+        "bn": "আমার মেয়ে প্রথম যেদিন স্কুলে এসেছিল, খুব ভয় পেয়েছিল। কিন্তু দিদিমণি আর মাস্টারমশাইদের ভালোবাসায় কয়েক দিনেই সে স্কুলটাকে আপন করে নিয়েছে। এখন রোজ সকালে নিজেই স্কুলে যাওয়ার জন্য তৈরি হয়ে বসে থাকে।",
+        "en": "On her first day my daughter was very scared. But with the love of the teachers she made the school her own within a few days. Now she gets ready for school by herself every morning."
+      }
+    },
+    {
+      "name": { "bn": "মেঘনাদ মণ্ডল", "en": "Meghnad Mondal" },
+      "child": { "bn": "অভিভাবক", "en": "Parent" },
+      "text": {
+        "bn": "এই স্কুলে পড়াশোনার পাশাপাশি খেলাধুলা, গান, ছবি আঁকা — সব দিকেই সমান যত্ন নেওয়া হয়। স্কুলের পরিবেশ খুব পরিষ্কার-পরিচ্ছন্ন আর সুন্দর বাগান আছে। ছেলের মধ্যে আত্মবিশ্বাস অনেক বেড়েছে।",
+        "en": "Along with studies, this school takes equal care of sports, music and drawing. The campus is very clean and has a lovely garden. My son has become much more confident."
+      }
+    },
+    {
+      "name": { "bn": "মৃত্যুঞ্জয় দাস", "en": "Mrityunjay Das" },
+      "child": { "bn": "অভিভাবক", "en": "Parent" },
+      "text": {
+        "bn": "শিক্ষক-শিক্ষিকারা প্রতিটি বাচ্চার দিকে আলাদা করে নজর দেন, আর কোনো সমস্যা হলে সঙ্গে সঙ্গে আমাদের জানান। মিড-ডে মিলও খুব যত্ন নিয়ে দেওয়া হয়। এমন একটা স্কুল আমাদের এলাকায় আছে বলে আমরা গর্বিত।",
+        "en": "The teachers give individual attention to every child and inform us right away if there is any problem. The mid-day meal is served with great care. We are proud to have such a school in our area."
+      }
+    }
+  ]
+}

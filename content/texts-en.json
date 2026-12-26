@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "title": "Giribala Adarsha Free Primary School | Raidighi",
+    "galleryTitle": "Gallery | Giribala Adarsha Free Primary School",
+    "blogTitle": "Blog | Giribala Adarsha Free Primary School",
+    "description": "Giribala Adarsha Free Primary School, Raidighi, South 24 Parganas, West Bengal. Free education from pre-primary to Class V. Admission, teachers, photos and contact details.",
+    "galleryDescription": "Photos and videos from Giribala Adarsha Free Primary School, Raidighi.",
+    "blogDescription": "News and activities of Giribala Adarsha Free Primary School, Raidighi."
+  },
+  "brand": {
+    "name": "Giribala Adarsha",
+    "sub": "Free Primary School"
+  },
+  "lang": {
+    "switch": "বাংলা"
+  },
+  "nav": {
+    "enquire": "Enquire Now"
+  },
+  "wa": {
+    "float": "WhatsApp Us"
+  },
+  "hero": {
+    "title1": "Giribala Adarsha",
+    "title2": "Free Primary School",
+    "text": "A child's first lessons, built on love, care and joy. From pre-primary to Class V — completely free of cost.",
+    "tagline": "The joy of learning, learning with joy"
+  },
+  "about": {
+    "kicker": "About Us",
+    "title": "A Place Where Children Thrive",
+    "lead": "Founded in 2001, Giribala Adarsha Free Primary School is a trusted home of quality, free primary education for the children of Raidighi.",
+    "storyTitle": "The Story Behind Our Name",
+    "story": "The land for the school was generously donated by a kind-hearted land donor. Named after the donor, in honour of that noble gift, the school was named “Giribala Adarsha Free Primary School”. Since then, thousands of children from the area have taken their first steps in education here.",
+    "awardsTitle": "Our Recognitions",
+    "msgTitle": "Message from the Head Teacher",
+    "msg": "A primary school is a child's very first school of life — it is here that the joy of learning, self-confidence and values take root. We believe every child is unique, and with love and care each one can blossom in their own way. That is why, alongside studies, we nurture our children through games, songs, drawing, gardening and festivals, helping them grow into kind and responsible human beings. The trust and support of our parents is our greatest strength. Let us come together to build a bright and beautiful future for our children.",
+    "msgName": "Prasenjit Pramanik",
+    "msgRole": "Head Teacher · Shiksharatna Awardee"
+  },
+  "prog": {
+    "kicker": "Our Classes",
+    "title": "Pre-Primary to Class V",
+    "lead": "Learning through play, songs and joy — from pre-primary to Class V."
+  },
+  "why": {
+    "kicker": "Why Choose Us",
+    "title": "Everything Your Child Deserves",
+    "lead": "Beyond academics — a complete school life that is safe, clean and joyful."
+  },
+  "adm": {
+    "kicker": "Admission",
+    "title": "Documents Needed for Admission",
+    "lead": "The school is completely free. Please bring the following documents at the time of admission.",
+    "timeTitle": "School Hours",
+    "cta": "Contact for Admission"
+  },
+  "teach": {
+    "kicker": "Our Team",
+    "title": "Meet Our Teachers",
+    "lead": "Trained, dedicated teachers who nurture every child's potential with love.",
+    "qual": "Qualification",
+    "exp": "Experience",
+    "joined": "Joined this school"
+  },
+  "gal": {
+    "kicker": "Gallery",
+    "title": "Moments of Joy",
+    "lead": "Glimpses of learning, play and celebration at our school.",
+    "all": "View all photos & videos",
+    "photos": "Photos",
+    "videos": "Videos",
+    "soon": "Photos coming soon",
+    "noVideos": "Videos coming soon. Stay tuned to our YouTube channel.",
+    "back": "← Back to Home",
+    "pageLead": "Moments from school events, sports and everyday learning."
+  },
+  "test": {
+    "kicker": "Testimonials",
+    "title": "What Parents Say",
+    "lead": "The trust and love of our parents is our greatest reward."
+  },
+  "con": {
+    "kicker": "Contact Us",
+    "title": "Let Your Child's Journey Begin Here",
+    "lead": "Reach out for admissions or any questions — we'd be delighted to welcome you.",
+    "addr": "Address",
+    "addrv": "24 No. Lot, P.O. & P.S. – Raidighi, Mathurapur East Circle, Dist. – South 24 Parganas, West Bengal – 743383",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "School Hours",
+    "hoursv": "Mon–Fri: 10:30 AM – 4:00 PM · Sat: 10:30 AM – 2:00 PM",
+    "map": "Open in Google Maps",
+    "locKicker": "Our Location",
+    "locTitle": "How to Reach Us",
+    "locLead": "Our school is at 24 No. Lot, Raidighi. See the map below, or open it in Google Maps for directions."
+  },
+  "form": {
+    "title": "Admission Enquiry",
+    "lead": "Fill in the details and send — the message goes straight to our WhatsApp.",
+    "parent": "Parent's Name *",
+    "phone": "Phone Number *",
+    "child": "Child's Name",
+    "class": "Class for Admission",
+    "classPick": "Select",
+    "msg": "Your Question / Message",
+    "msgPh": "I would like to know about admission...",
+    "send": "Send on WhatsApp",
+    "err": "Please enter the parent's name and a valid 10-digit phone number.",
+    "waHead": "Hello, I would like to know about admission.",
+    "waParent": "Parent",
+    "waPhone": "Phone",
+    "waChild": "Child",
+    "waClass": "Class",
+    "waMsg": "Message"
+  },
+  "foot": {
+    "about": "Nurturing the next generation with love, care and quality education since 2001.",
+    "links": "Quick Links",
+    "contact": "Contact",
+    "udise": "UDISE Code",
+    "name": "Giribala Adarsha Free Primary School",
+    "rights": "All rights reserved.",
+    "follow": "Follow us on Facebook"
+  },
+  "fb": {
+    "float": "Facebook",
+    "title": "Our Facebook Page",
+    "text": "Visit our Facebook page for school news, photos and event updates.",
+    "btn": "Visit our Facebook Page",
+    "close": "Close"
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "School Activities",
+    "lead": "Regular activities, events and news from our school.",
+    "homeTitle": "Recent Activities",
+    "readMore": "Read more →",
+    "all": "View all posts",
+    "back": "← Back to all posts",
+    "empty": "New posts coming soon.",
+    "notFound": "Post not found."
+  },
+  "call": {
+    "label": "Call us"
+  }
+}

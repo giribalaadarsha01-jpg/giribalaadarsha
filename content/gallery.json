@@ -1,0 +1,104 @@
+{
+  "photos": [
+    {
+      "file": "/images/gallery/photo-02.jpeg",
+      "caption": {
+        "bn": "ছাত্রছাত্রীরা দোল উৎসবে মেতেছে",
+        "en": "Students celebrating Dol (Holi)"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-03.jpeg",
+      "caption": {
+        "bn": "নেদারল্যান্ডের শিক্ষাবিদরা আমাদের স্কুলে ভিজিট করতে এসেছেন",
+        "en": "Educators from the Netherlands visiting our school"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-04.jpeg",
+      "caption": {
+        "bn": "বাৎসরিক ক্রীড়া প্রতিযোগিতায় ছাত্রছাত্রীদের সঙ্গে শিক্ষক শিক্ষিকারা",
+        "en": "Teachers with students at the annual sports meet"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-05.jpeg",
+      "caption": {
+        "bn": "বাৎসরিক ক্রীড়া প্রতিযোগিতায় বিজয়ী ছাত্রছাত্রীদের সঙ্গে প্রধান শিক্ষক মহাশয় ও সভাপতি মহাশয়",
+        "en": "Head Teacher and President with the winners of the annual sports meet"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-06.jpeg",
+      "caption": {
+        "bn": "শিক্ষক শিক্ষিকারা",
+        "en": "Our teachers"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-09.jpeg",
+      "caption": {
+        "bn": "স্কুলের বাগানের ছাত্রছাত্রীরা",
+        "en": "Students in the school garden"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-07.jpeg",
+      "caption": {
+        "bn": "শিক্ষারত্ন পুরস্কার গ্রহণ করছেন প্রধান শিক্ষক মহাশয়",
+        "en": "Head Teacher receiving the Shiksharatna Award"
+      }
+    },
+    {
+      "file": "/images/gallery/1.jpeg",
+      "caption": {
+        "bn": "শিক্ষারত্ন সম্মাননা ২০২০ — পশ্চিমবঙ্গ সরকার",
+        "en": "Shiksharatna Honour 2020 — Govt. of West Bengal"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-01.jpeg",
+      "caption": {
+        "bn": "সংবাদপত্রে প্রধান শিক্ষকের শিক্ষারত্ন প্রাপ্তির খবর",
+        "en": "News report on the Head Teacher's Shiksharatna Award"
+      }
+    },
+    {
+      "file": "/images/gallery/photo-08.jpeg",
+      "caption": {
+        "bn": "স্কুলের বাগান",
+        "en": "The school garden"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=8b1AIyX-LAY",
+      "title": {
+        "bn": "সংবাদে আমাদের বৃক্ষরোপণ কর্মসূচি",
+        "en": "Our plantation drive in the news"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5fyozRmU_ro",
+      "title": {
+        "bn": "ডিডি বাংলার খবরে খুদে পড়ুয়াদের পদ্ম চাষ",
+        "en": "Our students’ lotus farming on DD Bangla news"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pGLK1EsZ7Hs",
+      "title": {
+        "bn": "বনভোজন ২০২৬",
+        "en": "School picnic 2026"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eGUK1mWLdb4",
+      "title": {
+        "bn": "গিরিবালা আদর্শ বিদ্যালয়ে ভর্তি চলছে",
+        "en": "Admission open at Giribala Adarsha"
+      }
+    }
+  ]
+}

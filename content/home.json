@@ -1,0 +1,549 @@
+{
+  "sections": [
+    {
+      "type": "builtin",
+      "id": "home",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "about",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "programs",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "facilities",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "admission",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "teachers",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "gallery",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "blog",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "testimonials",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "contact",
+      "show": true,
+      "bg": ""
+    },
+    {
+      "type": "builtin",
+      "id": "location",
+      "show": true,
+      "bg": ""
+    }
+  ],
+  "menu": [
+    {
+      "label": {
+        "bn": "হোম",
+        "en": "Home"
+      },
+      "link": "#home",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "আমাদের কথা",
+        "en": "About"
+      },
+      "link": "#about",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "শ্রেণি",
+        "en": "Classes"
+      },
+      "link": "#programs",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "ভর্তি",
+        "en": "Admission"
+      },
+      "link": "#admission",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "গ্যালারি",
+        "en": "Gallery"
+      },
+      "link": "#gallery",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "ব্লগ",
+        "en": "Blog"
+      },
+      "link": "blog.html",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "শিক্ষকমণ্ডলী",
+        "en": "Our Teachers"
+      },
+      "link": "#teachers",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "মতামত",
+        "en": "Testimonials"
+      },
+      "link": "#testimonials",
+      "show": true
+    },
+    {
+      "label": {
+        "bn": "যোগাযোগ",
+        "en": "Contact"
+      },
+      "link": "#contact",
+      "show": true
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": {
+        "bn": "হোম",
+        "en": "Home"
+      },
+      "link": "#home"
+    },
+    {
+      "label": {
+        "bn": "আমাদের কথা",
+        "en": "About"
+      },
+      "link": "#about"
+    },
+    {
+      "label": {
+        "bn": "শ্রেণি",
+        "en": "Classes"
+      },
+      "link": "#programs"
+    },
+    {
+      "label": {
+        "bn": "ভর্তি",
+        "en": "Admission"
+      },
+      "link": "#admission"
+    },
+    {
+      "label": {
+        "bn": "গ্যালারি",
+        "en": "Gallery"
+      },
+      "link": "gallery.html"
+    },
+    {
+      "label": {
+        "bn": "ব্লগ",
+        "en": "Blog"
+      },
+      "link": "blog.html"
+    },
+    {
+      "label": {
+        "bn": "যোগাযোগ",
+        "en": "Contact"
+      },
+      "link": "#contact"
+    }
+  ],
+  "badges": [
+    {
+      "icon": "🏆",
+      "text": {
+        "bn": "সরকারি পুরস্কারপ্রাপ্ত বিদ্যালয়",
+        "en": "State Award-Winning School"
+      }
+    }
+  ],
+  "heroChips": [
+    {
+      "icon": "",
+      "strong": {
+        "bn": "২৫+",
+        "en": "25+"
+      },
+      "text": {
+        "bn": "বছরের পথচলা",
+        "en": "Years of Service"
+      }
+    },
+    {
+      "icon": "",
+      "strong": {
+        "bn": "অসংখ্য",
+        "en": "Many"
+      },
+      "text": {
+        "bn": "পুরস্কারে সম্মানিত",
+        "en": "Awards & Honours"
+      }
+    },
+    {
+      "icon": "📍",
+      "strong": {
+        "bn": "",
+        "en": ""
+      },
+      "text": {
+        "bn": "২৪ নং লাট, রায়দিঘী, দক্ষিণ ২৪ পরগণা",
+        "en": "24 No. Lot, Raidighi, South 24 Parganas"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": {
+        "bn": "২০০১",
+        "en": "2001"
+      },
+      "label": {
+        "bn": "প্রতিষ্ঠা",
+        "en": "Established"
+      }
+    },
+    {
+      "value": {
+        "bn": "প্রশিক্ষিত",
+        "en": "Trained"
+      },
+      "label": {
+        "bn": "শিক্ষক-শিক্ষিকাগণ",
+        "en": "Teachers"
+      }
+    },
+    {
+      "value": {
+        "bn": "অবৈতনিক",
+        "en": "Free"
+      },
+      "label": {
+        "bn": "সরকারি বিদ্যালয়",
+        "en": "Government School"
+      }
+    },
+    {
+      "value": {
+        "bn": "অসংখ্য",
+        "en": "Many"
+      },
+      "label": {
+        "bn": "পুরস্কার ও সম্মাননা",
+        "en": "Awards & Honours"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "icon": "🏅",
+      "title": {
+        "bn": "শিশুমিত্র বিদ্যালয় পুরস্কার",
+        "en": "Shishu Mitra Vidyalaya Award"
+      },
+      "text": {
+        "bn": "২০১৫ · পশ্চিমবঙ্গ সরকার",
+        "en": "2015 · Govt. of West Bengal"
+      }
+    },
+    {
+      "icon": "🌿",
+      "title": {
+        "bn": "নির্মল বিদ্যালয় পুরস্কার",
+        "en": "Nirmal Vidyalaya Award"
+      },
+      "text": {
+        "bn": "২০১৩ · পশ্চিমবঙ্গ সরকার",
+        "en": "2013 · Govt. of West Bengal"
+      }
+    },
+    {
+      "icon": "⭐",
+      "title": {
+        "bn": "শিক্ষারত্ন পুরস্কার",
+        "en": "Shiksharatna Award"
+      },
+      "text": {
+        "bn": "২০২০ · প্রধান শিক্ষক",
+        "en": "2020 · Head Teacher"
+      }
+    }
+  ],
+  "values": [
+    {
+      "icon": "💜",
+      "title": {
+        "bn": "ভালোবাসা ও যত্ন",
+        "en": "Love & Care"
+      },
+      "text": {
+        "bn": "প্রতিটি শিশুকে আমরা নিজের সন্তানের মতো দেখি — নিরাপদ, আনন্দময় পরিবেশে।",
+        "en": "We treat every child as our own, in a safe and joyful environment."
+      }
+    },
+    {
+      "icon": "📚",
+      "title": {
+        "bn": "মানসম্মত শিক্ষা",
+        "en": "Quality Education"
+      },
+      "text": {
+        "bn": "খেলার ছলে শেখা আর নিয়মিত পাঠের মেলবন্ধনে শিশুর ভিত মজবুত হয়।",
+        "en": "Play-based learning blended with regular lessons builds a strong foundation."
+      }
+    },
+    {
+      "icon": "👩‍🏫",
+      "title": {
+        "bn": "অভিজ্ঞ শিক্ষক",
+        "en": "Experienced Teachers"
+      },
+      "text": {
+        "bn": "প্রশিক্ষিত শিক্ষকেরা প্রতিটি শিশুর প্রতি আলাদা করে নজর দেন।",
+        "en": "Our trained teachers give personal attention to every child."
+      }
+    }
+  ],
+  "facilities": [
+    {
+      "icon": "🍛",
+      "color": "#FFE3D3",
+      "title": {
+        "bn": "মিড-ডে মিল",
+        "en": "Mid-Day Meal"
+      },
+      "text": {
+        "bn": "প্রতিদিন পুষ্টিকর, গরম ও পরিচ্ছন্নভাবে রান্না করা দুপুরের খাবার।",
+        "en": "Nutritious, hot meals cooked hygienically every day."
+      }
+    },
+    {
+      "icon": "🖥️",
+      "color": "#DCE9FF",
+      "title": {
+        "bn": "স্মার্ট ক্লাসরুম",
+        "en": "Smart Classroom"
+      },
+      "text": {
+        "bn": "ডিজিটাল মাধ্যমে ছবি ও ভিডিওর সাহায্যে আনন্দের সঙ্গে শেখা।",
+        "en": "Learning made fun with pictures and videos on digital screens."
+      }
+    },
+    {
+      "icon": "💻",
+      "color": "#E9E0FF",
+      "title": {
+        "bn": "কম্পিউটার",
+        "en": "Computer"
+      },
+      "text": {
+        "bn": "ছোট থেকেই কম্পিউটারের সঙ্গে পরিচয় ও হাতে-কলমে শেখা।",
+        "en": "Early, hands-on introduction to computers."
+      }
+    },
+    {
+      "icon": "📚",
+      "color": "#FFF2C2",
+      "title": {
+        "bn": "লাইব্রেরি",
+        "en": "Library"
+      },
+      "text": {
+        "bn": "গল্পের বই, ছবির বই আর পড়ার অভ্যাস গড়ে তোলার জায়গা।",
+        "en": "Story books, picture books and a space to build a reading habit."
+      }
+    },
+    {
+      "icon": "⚽",
+      "color": "#D6F7D6",
+      "title": {
+        "bn": "খেলার মাঠ",
+        "en": "Playground"
+      },
+      "text": {
+        "bn": "খোলা মাঠে খেলাধুলা, শরীরচর্চা আর বার্ষিক ক্রীড়া।",
+        "en": "Open ground for games, exercise and annual sports."
+      }
+    },
+    {
+      "icon": "🎭",
+      "color": "#FCE1F6",
+      "title": {
+        "bn": "সাংস্কৃতিক মঞ্চ",
+        "en": "Cultural Stage"
+      },
+      "text": {
+        "bn": "গান, নাচ, আবৃত্তি ও নাটকে প্রতিভা প্রকাশের মঞ্চ।",
+        "en": "A stage for songs, dance, recitation and drama."
+      }
+    },
+    {
+      "icon": "🚰",
+      "color": "#DCF4FF",
+      "title": {
+        "bn": "বিশুদ্ধ পানীয় জল",
+        "en": "Safe Drinking Water"
+      },
+      "text": {
+        "bn": "শিশুদের জন্য সবসময় নিরাপদ ও পরিশুদ্ধ পানীয় জল।",
+        "en": "Clean, purified drinking water for children at all times."
+      }
+    },
+    {
+      "icon": "🚻",
+      "color": "#E9E0FF",
+      "title": {
+        "bn": "পরিচ্ছন্ন শৌচাগার",
+        "en": "Clean Toilets"
+      },
+      "text": {
+        "bn": "ছাত্র ও ছাত্রীদের জন্য আলাদা, পরিষ্কার শৌচাগার।",
+        "en": "Separate, clean toilets for boys and girls."
+      }
+    },
+    {
+      "icon": "📹",
+      "color": "#FFE3D3",
+      "title": {
+        "bn": "সিসিটিভি নজরদারি",
+        "en": "CCTV Surveillance"
+      },
+      "text": {
+        "bn": "সিসিটিভি ক্যামেরায় সুরক্ষিত বিদ্যালয় চত্বর।",
+        "en": "School premises secured with CCTV cameras."
+      }
+    },
+    {
+      "icon": "🌻",
+      "color": "#D6F7D6",
+      "title": {
+        "bn": "সবুজ বাগান",
+        "en": "Green Garden"
+      },
+      "text": {
+        "bn": "ফুল ও গাছে ভরা বাগান — প্রকৃতিকে কাছ থেকে চেনা।",
+        "en": "A garden full of flowers and trees — learning from nature."
+      }
+    }
+  ],
+  "documents": [
+    {
+      "text": {
+        "bn": "শিশুর আধার কার্ড",
+        "en": "Child's Aadhaar card"
+      }
+    },
+    {
+      "text": {
+        "bn": "বাবার আধার কার্ড",
+        "en": "Father's Aadhaar card"
+      }
+    },
+    {
+      "text": {
+        "bn": "মায়ের আধার কার্ড",
+        "en": "Mother's Aadhaar card"
+      }
+    },
+    {
+      "text": {
+        "bn": "জন্ম সার্টিফিকেট",
+        "en": "Birth certificate"
+      }
+    },
+    {
+      "text": {
+        "bn": "ব্লাড গ্রুপের রিপোর্ট",
+        "en": "Blood group report"
+      }
+    },
+    {
+      "text": {
+        "bn": "৩ কপি পাসপোর্ট সাইজ ছবি",
+        "en": "3 passport-size photographs"
+      }
+    },
+    {
+      "text": {
+        "bn": "কাস্ট সার্টিফিকেট (সংরক্ষিত শ্রেণির ক্ষেত্রে)",
+        "en": "Caste certificate (for reserved categories)"
+      }
+    }
+  ],
+  "hours": [
+    {
+      "day": {
+        "bn": "সোম – শুক্র",
+        "en": "Mon – Fri"
+      },
+      "time": {
+        "bn": "সকাল ১০:৩০ – বিকাল ৪:০০",
+        "en": "10:30 AM – 4:00 PM"
+      }
+    },
+    {
+      "day": {
+        "bn": "শনিবার",
+        "en": "Saturday"
+      },
+      "time": {
+        "bn": "সকাল ১০:৩০ – দুপুর ২:০০",
+        "en": "10:30 AM – 2:00 PM"
+      }
+    },
+    {
+      "day": {
+        "bn": "রবিবার",
+        "en": "Sunday"
+      },
+      "time": {
+        "bn": "ছুটি",
+        "en": "Holiday"
+      }
+    }
+  ]
+}

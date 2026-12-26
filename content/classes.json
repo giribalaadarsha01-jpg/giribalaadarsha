@@ -1,0 +1,46 @@
+{
+  "classes": [
+    {
+      "name": {
+        "bn": "প্রাক-প্রাথমিক",
+        "en": "Pre-Primary"
+      },
+      "image": "/images/classes/pre-primary.svg"
+    },
+    {
+      "name": {
+        "bn": "প্রথম শ্রেণি",
+        "en": "Class I"
+      },
+      "image": "/images/classes/class-1.svg"
+    },
+    {
+      "name": {
+        "bn": "দ্বিতীয় শ্রেণি",
+        "en": "Class II"
+      },
+      "image": "/images/classes/class-2.svg"
+    },
+    {
+      "name": {
+        "bn": "তৃতীয় শ্রেণি",
+        "en": "Class III"
+      },
+      "image": "/images/classes/class-3.svg"
+    },
+    {
+      "name": {
+        "bn": "চতুর্থ শ্রেণি",
+        "en": "Class IV"
+      },
+      "image": "/images/classes/class-4.svg"
+    },
+    {
+      "name": {
+        "bn": "পঞ্চম শ্রেণি",
+        "en": "Class V"
+      },
+      "image": "/images/classes/class-5.svg"
+    }
+  ]
+}

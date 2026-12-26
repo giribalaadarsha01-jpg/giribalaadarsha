@@ -1,0 +1,4 @@
+# শুধু Netlify ব্যবহার করলে লাগে। Cloudflare Pages-এ ড্যাশবোর্ডে একই দুটো মান বসাতে হয়।
+[build]
+  command = "npm run build"
+  publish = "dist"

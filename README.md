@@ -9,12 +9,10 @@
 
 ভিডিও ফাইল, Word ফাইল আর শিক্ষকদের আসল বড় ছবি আপলোড হবে না (`.gitignore`-এ বাদ দেওয়া আছে)।
 
-**খ. Cloudflare Pages — সাইট দেখানোর জায়গা**
-1. https://dash.cloudflare.com/sign-up -এ ফ্রি অ্যাকাউন্ট খুলুন।
-2. **Workers & Pages → Create application** → নিচের দিকে **Pages**-এর লিঙ্ক (Get started / Continue to Pages) → **Import an existing Git repository**।
-3. GitHub যুক্ত করে `giribalaadarsha` বাছুন → **Begin setup**।
-4. Project name: `giribalaadarsha` · Production branch: `main` · Build command: `npm run build` · Build output directory: `dist`
-5. **Save and Deploy**। কয়েক মিনিটে সাইট চালু হবে, ঠিকানা হবে `https://giribalaadarsha.pages.dev` (নামটা অন্য কেউ নিয়ে থাকলে একটু আলাদা হবে)।
+**খ. Cloudflare — সাইট দেখানোর জায়গা**
+1. https://dash.cloudflare.com → **Compute → Workers & Pages → Create application → From Git repository** → GitHub → `giribalaadarsha`।
+2. Project name: `giribalaadarsha` · Build command: `npm run build` · Deploy command: `npx wrangler deploy` → **Deploy**।
+3. ঠিকানা: https://giribalaadarsha.giribalaadarsha01.workers.dev (সেটিংস `wrangler.jsonc`-এ)
 
 **গ. অ্যাডমিন প্যানেলে ঢোকা**
 1. `আপনার-সাইট/admin/` খুলুন → **Sign In Using Access Token**।
@@ -30,7 +28,7 @@
 6. Google Maps-এ স্কুলের জায়গাটা https://business.google.com থেকে নিজের নামে নিন, ওয়েবসাইটের ঘরে সাইটের ঠিকানা দিন। Facebook পেজেও ঠিকানাটা দিন।
 
 ## ৩. পরে নিজের ডোমেইন
-Cloudflare → প্রোজেক্ট → **Custom domains → Set up a domain**। তারপর অ্যাডমিন → সেটিংস → "সাইটের ঠিকানা" ঘরে নতুন ঠিকানা দিন, আর Search Console-এ নতুন ঠিকানাটাও যোগ করুন।
+Cloudflare → প্রোজেক্ট → **Settings → Domains & Routes → Add → Custom domain**। তারপর অ্যাডমিন → সেটিংস → "সাইটের ঠিকানা" ঘরে নতুন ঠিকানা দিন, আর Search Console-এ নতুন ঠিকানাটাও যোগ করুন।
 
 ## ৪. অ্যাডমিন প্যানেলে কী কোথায়
 | কী বদলাবেন | কোথায় |

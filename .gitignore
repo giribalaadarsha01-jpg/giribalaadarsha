@@ -10,3 +10,4 @@ images/teachers/*.jpeg
 images/blog/newspaper.png
 images/blog/mid-day-meal.jpeg
 .claude/
+.wrangler/

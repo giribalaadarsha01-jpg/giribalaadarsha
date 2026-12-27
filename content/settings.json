@@ -1,14 +1,9 @@
 {
-  "siteUrl": "https://giribalaadarsha.giribalaadarsha01.workers.dev",
-  "googleVerification": "",
-  "logo": "/images/logo.svg",
-  "favicon": "/images/favicon.svg",
-  "shareImage": "/images/share.jpg",
-  "whatsapp": "919932606806",
   "phones": [
     "9932606806",
     "8016684014"
   ],
+  "whatsapp": "919932606806",
   "email": "",
   "facebook": "https://www.facebook.com/giribalaadarsha.fp",
   "udise": "19182413901",
@@ -16,11 +11,16 @@
   "mapQuery": "Giribala Adarsha Abaitanik Primary School, Raidighi, West Bengal 743383",
   "heroImage": "/images/hero/school-building.jpeg",
   "headPhoto": "/images/teachers/faces/prasenjit-pramanik-1.jpg",
+  "logo": "/images/logo.svg",
+  "favicon": "/images/favicon.svg",
+  "shareImage": "/images/share.jpg",
   "colors": {
     "primary": "#7B3FC0",
     "heading": "#4A2470",
     "accent": "#F5A623",
     "dark": "#241A30",
     "text": "#2B1F3A"
-  }
+  },
+  "siteUrl": "https://giribalaadarsha.giribalaadarsha01.workers.dev",
+  "googleVerification": "QH6lkBMZGmBp_CUANlCLgEhHQ1Q7WwBDNhM49oeoHEA"
 }
